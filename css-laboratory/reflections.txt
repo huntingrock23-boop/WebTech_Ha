@@ -1,0 +1,22 @@
+
+## Laboratory 1
+**Difference between inline, internal, and external CSS?**
+Inline CSS is written in an element's `style` attribute and affects only that element. Internal CSS is written inside a `<style>` tag in the page's `<head>` and affects that one page. External CSS is stored in a separate `.css` file linked with `<link>` and can style many pages.
+
+**Which method for a website with multiple pages?**
+External CSS, because one file controls the look of every page. A change made once updates the whole site, the code stays organized, and the browser can cache the file for faster loading.
+
+## Laboratory 2
+**Difference between `.card` and `#page-title`?**
+`.card` is a class selector that can be reused on many elements, while `#page-title` is an ID selector that must be unique and targets only one element. IDs also have higher specificity than classes.
+
+## Laboratory 4
+**How does padding differ from margin?**
+Padding is the space inside an element between its content and its border. Margin is the space outside the border that separates the element from its neighbors.
+
+**What does `box-sizing: border-box` do?**
+It makes the declared width and height include the padding and border, so an element does not grow larger than the size you set.
+
+**How can excessive margin affect a layout?**
+Too much margin pushes elements far apart, wastes space, can cause items to wrap or overflow on small screens, and may produce unwanted horizontal scrolling.
+EOF

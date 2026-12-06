@@ -32,3 +32,11 @@ h1{
     font-weight: lighter;
     margin-left: 40px;
 }
+
+article{
+
+    font-size: xx-large;
+    font-style: italic;
+    color: gold;
+    background-color: blue;
+}
