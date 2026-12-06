@@ -1,0 +1,34 @@
+body {
+
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 10px;
+    marging-right: 20px;;
+    margin-left: 20px;
+}
+
+h1{
+
+    color: blue;
+    background-color: yellow;
+}
+
+.menu{
+
+    font-weight: bold;
+    list-style-type: none;
+    
+}
+
+.main{
+
+    font-weight: bold;
+    list-stlye-type: none;
+
+}
+
+.main{
+
+    border-style: dashed;
+    font-weight: lighter;
+    margin-left: 40px;
+}

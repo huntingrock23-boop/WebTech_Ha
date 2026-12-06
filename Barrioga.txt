@@ -1,0 +1,1255 @@
+commit e8d5b2f92ab5df5d481a80e8ec0fef85b070728b
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-29 01:36:37 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-29 01:36:37 +0000
+
+    added html file
+
+diff --git a/HTML-LAB/multimedia.html b/HTML-LAB/multimedia.html
+new file mode 100644
+index 0000000..9046bf2
+--- /dev/null
++++ b/HTML-LAB/multimedia.html
+@@ -0,0 +1,49 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>LAB ACTIVITY 9: Multimedia</title>
++</head>
++<body>
++
++    <header>
++        <h1>LAB ACTIVITY 9: Multimedia Elements</h1>
++    </header>
++
++    <main>
++        <section>
++            <h2>1. Image Element</h2>
++            <img src="download.webp" alt="" width="600" height="300">
++        </section>
++
++        <section>
++            <h2>2. Audio Element</h2>
++            <audio controls>
++                <source src="sample-audio.mp3" type="audio/mpeg">
++                <source src="sample-audio.ogg" type="audio/ogg">
++                Your browser does not support the audio element.
++            </audio>
++        </section>
++
++        <section>
++            <h2>3. Video Element</h2>
++            <video width="640" height="360" controls>
++                <source src="sample-video.mp4" type="video/mp4">
++                <source src="sample-video.webm" type="video/webm">
++                Your browser does not support the video element.
++            </video>
++        </section>
++
++        <section>
++            <h2>4. Embedded Educational Video</h2>
++            <iframe width="560" height="315" src="https://www.youtube.com/embed/e_04ZrNroTo" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
++        </section>
++    </main>
++
++    <footer>
++        <p>&copy; 2026 Web Development Student. All Rights Reserved.</p>
++    </footer>
++
++</body>
++</html>
+\ No newline at end of file
+
+commit dbbf483309bb2d952dfed1a3b2087e79ead681f0
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-29 01:27:03 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-29 01:27:03 +0000
+
+    added html file
+
+diff --git a/HTML-LAB/semantic.html b/HTML-LAB/semantic.html
+new file mode 100644
+index 0000000..f53994a
+--- /dev/null
++++ b/HTML-LAB/semantic.html
+@@ -0,0 +1,42 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>LAB ACTIVITY 8: HTML Semantic Elements</title>
++</head>
++<body>
++
++    <header>
++        <h1>Web Development Portal</h1>
++    </header>
++
++    <nav>
++        <a href="#home">Home</a> |
++        <a href="#about">About</a> |
++        <a href="#contact">Contact</a>
++    </nav>
++
++    <main>
++        <section>
++            <h2>Featured Topic</h2>
++
++            <article>
++                <h3>The Importance of Web Development Skills</h3>
++                <p>In today's digital era, web development skills have become essential for modern technical professionals. As companies transition their services online, the ability to design, build, and maintain functional websites serves as a foundation for digital innovation.</p>
++                <p>Learning web development fosters critical thinking and problem solving capabilities. Beyond writing markup and styles, developers learn how systems communicate, how information is organized, and how to create accessible user experiences.</p>
++            </article>
++
++            <aside>
++                <h4>Quick Fact</h4>
++                <p>Semantic HTML elements communicate the precise meaning of content to browsers, screen readers, and search engines.</p>
++            </aside>
++        </section>
++    </main>
++
++    <footer>
++        <p>&copy; 2026 Web Development Student. All Rights Reserved.</p>
++    </footer>
++
++</body>
++</html>
+\ No newline at end of file
+
+commit a7c267b92b0666f734467c2f7704ad69a4693d9a
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-29 01:20:15 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-29 01:20:15 +0000
+
+    html file
+
+diff --git a/HTML-LAB/schedule.html b/HTML-LAB/schedule.html
+new file mode 100644
+index 0000000..3d01e7c
+--- /dev/null
++++ b/HTML-LAB/schedule.html
+@@ -0,0 +1,53 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <h2>Weekly Class Schedule</h2>
++
++    <table border="1">
++        <tr>
++            <th>Day</th>
++            <th>Time</th>
++            <th>Subject</th>
++            <th>Room</th>
++            <th>Instructor</th>
++        </tr>
++        <tr>
++            <!-- rowspan used to span Monday across two consecutive time slots/rows -->
++            <td rowspan="2">Monday</td>
++            <td>8:00 AM</td>
++            <td>Web Development</td>
++            <td>LAB 1</td>
++            <td>Instructor Name</td>
++        </tr>
++        <tr>
++            <!-- The Monday cell is omitted here because the rowspan covers it -->
++            <td>9:30 AM</td>
++            <td>Web Development Lab</td>
++            <td>LAB 1</td>
++            <td>Instructor Name</td>
++        </tr>
++        <tr>
++            <!-- colspan used to span a Lunch Break horizontally across multiple columns -->
++            <td>Monday - Friday</td>
++            <td>12:00 PM</td>
++            <td colspan="3" align="center">LUNCH BREAK</td>
++        </tr>
++        <tr>
++            <td>Tuesday</td>
++            <td>10:00 AM</td>
++            <td>Database</td>
++            <td>LAB 2</td>
++            <td>Instructor Name</td>
++        </tr>
++    </table>
++
++</body>
++</html>
++
++
+
+commit 0822d35490f52bb7e8a9943aed290889eda4985e
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-13 01:48:50 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-13 01:48:50 +0000
+
+    added html file
+
+diff --git a/HTML-LAB/images.html b/HTML-LAB/images.html
+new file mode 100644
+index 0000000..99830c7
+--- /dev/null
++++ b/HTML-LAB/images.html
+@@ -0,0 +1,34 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++    <h1>Profile Picture</h1>
++    <section>
++        <a href="https://www.google.com/imgres?q=lamelo&imgurl=https%3A%2F%2Fa.espncdn.com%2Fcombiner%2Fi%3Fimg%3D%2Fi%2Fheadshots%2Fnba%2Fplayers%2Ffull%2F4432816.png&imgrefurl=https%3A%2F%2Fwww.espn.ph%2Fnba%2Fplayer%2F_%2Fid%2F4432816%2Flamelo-ball&docid=-HRFWrsS8Rf2KM&tbnid=CLzaVkYTbhf77M&vet=12ahUKEwjPks-g7LWXAxUmb2wGHc5tD28QnPAOegQINhAA..i&w=600&h=436&hcb=2&ved=2ahUKEwjPks-g7LWXAxUmb2wGHc5tD28QnPAOegQINhAA" target="_blank">
++
++    <image
++        src="download.webp"
++        alt="Profile photo"
++        width="250"
++        height="200"  
++        style="border-radius: 50%;"
++    ></image>
++    </a></section>
++    
++    <section>
++        
++    <h3>Barrioga Esteban jr T</h3>
++    
++    <p>Im a Web Developer who helps tourist achieve what they want. I am specializes in HTMl CSS JavaScript PHP Git. Outside of work, I like basketball and online games.</p>
++
++    </section>
++    
++ 
++
++</body>
++</html>
+\ No newline at end of file
+
+commit d07503f6db98af431aa571f13ba048297107ce8c
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-10 02:03:17 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-10 02:03:17 +0000
+
+    added html file
+
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+new file mode 100644
+index 0000000..2fa4f4b
+--- /dev/null
++++ b/emmet-laboratory/portfolio.html
+@@ -0,0 +1,95 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Student Portfolio</title>
++</head>
++<body>
++
++    <header id="home">
++        <h1>Barrioga, Esteban jr T.</h1>
++        <p>I'm currently a freshman at the University of Cordilleras, diving headfirst into a Bachelor of Science in Information Technology. Why IT, you ask? Well, let’s just say my curiosity about tech was the perfect excuse to start building a career in the ever-expanding digital jungle. I mean, who wouldn’t want to be part of the tech world, right?</p>
++        <nav>
++            <ul>
++                <li><a href="#home">Home</a></li>
++                <li><a href="#about">About</a></li>
++                <li><a href="#skills">Skills</a></li>
++                <li><a href="#projects">Projects</a></li>
++                <li><a href="#contact">Contact</a></li>
++            </ul>
++        </nav>
++    </header>
++    
++    <section id="about">
++        <h2>About Me</h2>
++       
++        <img src="download.webp" alt="Profile Image" width="180" height="150" style="border-radius: 50%;">
++        <p>Im a Web Developer who helps tourist achieve what they want. I am specializes in HTMl CSS JavaScript PHP Git. Outside of work, I like basketball and online games.</p>
++    </section>
++    
++    <section id="skills">
++        <h2>Skills</h2>
++        <ul>
++            <li>HTML</li>
++            <li>CSS</li>
++            <li>JavaScript</li>
++            <li>PHP</li>
++            <li>Git</li>
++        </ul>
++    </section>
++
++    
++    <section id="projects">
++        <h2>Projects</h2>
++              
++        <div class="project-card">
++            <h3>Project Title 1: Tourism-website</h3>
++            <p>At Adventure, we're passionate about travel and adventure. Our mission is to bring the world's wonders closer to you and help you make the most of your travel experiences.
++            We believe that every journey is an opportunity to learn, grow, and connect with people and places around the globe.
++            This is a simple website
++            Pure HTML, CSS, JavaScript used</p>
++            <a href="https://simple-tourism-organization.netlify.app/" target="_blank">View Project</a>
++        </div>
++
++        <div class="project-card">
++            <h3>Project Title 2: Anistream</h3>
++            <p>A dummy website using HTML and CSS Anistream is an anime streaming service</p>
++            <a href="https://harshverma2002.github.io/Anistream/" target="_blank">View Project</a>
++        </div>
++      
++        <div class="project-card">
++            <h3>Project Title 3: FOOD 🍔 - Food Ordering Website</h3>
++            <p>This repository hosts the source code for FOOD, a dynamic food ordering website built with the MERN Stack. It offers a user-friendly platform for seamless online food ordering.</p>
++            <a href="https://devvj-1.github.io/Food-order-website/" target="_blank">View Project</a>
++        </div>
++    </section>
++
++    <section id="contact">
++        <h2>Contact Me</h2>
++            <div class="form-group">
++                <label for="name">Name:</label>
++                <input type="text" id="name" name="name">
++            </div>
++            <div class="form-group">
++                <label for="email">Email:</label>
++                <input type="email" id="email" name="email">
++            </div>
++            <div class="form-group">
++                <label for="subject">Subject:</label>
++                <input type="text" id="subject" name="subject">
++            </div>
++            <div class="form-group">
++                <label for="message">Message:</label>
++                <textarea id="message" name="message" rows="5"></textarea>
++            </div>
++            <button type="submit">Submit</button>
++        </form>
++    </section>
++
++    <footer>
++        <p> © 2026 - Barrioga, Esteban jr T.</p>
++    </footer>
++
++</body>
++</html>
+
+commit e134cc337bfff6a53cdc01b30fead46b0aadd590
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-08 01:49:08 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-08 01:49:08 +0000
+
+    added html file
+
+diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
+new file mode 100644
+index 0000000..e668242
+--- /dev/null
++++ b/emmet-laboratory/05-semantic.html
+@@ -0,0 +1,61 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <header>
++        <h1></h1>
++    </header>
++
++    <nav>
++        <ul>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++        </ul>
++    </nav>
++
++    <main>
++        <section>
++            <article></article>
++        </section>
++    </main>
++
++    <footer>
++        <p></p>
++    </footer>
++
++    <div class="container">
++        <header>
++            <h1>My Portfolio</h1>
++            <p>Web Developer</p>
++            <nav>
++                <ul>
++                    <li><a href="">Menu 1</a></li>
++                    <li><a href="">Menu 2</a></li>
++                    <li><a href="">Menu 3</a></li>
++                    <li><a href="">Menu 4</a></li>
++                </ul>
++            </nav>
++        </header>
++    </div>
++
++    <div class="container">
++        <header>
++            <h1>My Porfolio</h1>
++            <nav>
++                <ul>
++                    <li><a href=""></a></li>
++                    <li><a href=""></a></li>
++                    <li><a href=""></a></li>
++                    <li><a href=""></a></li>
++                </ul>
++            </nav>
++        </header>
++    </div>
++</body>
++</html>
+\ No newline at end of file
+
+commit 136ec1bc6e51e5d232d65249837349d9137fa875
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-08 01:42:47 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-08 01:42:47 +0000
+
+    updated file
+
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+index 85b48ae..c709db1 100644
+--- a/emmet-laboratory/04-form.html
++++ b/emmet-laboratory/04-form.html
+@@ -14,8 +14,68 @@
+     <input type="submit" value="">
+ 
+     <hr>
+-    <input type="text" placeholder="Enter Student Id">
++    <h1>Registration Form</h1>
++
++    <labe>Student ID:</labe>
++    <input type="text" name="" id="">
++
++    <br><br>
++    
+     
++    <label for="">Full name:</label>
++    <input type="text" name="" id="">
++
++    <br><br>
++
++    <label for="">Email Address:</label>
++    <input type="email" name="" id="">
++
++    <br><br>
++
++    <label for="">Password:</label>
++    <input type="password" name="" id="">
++
++    <br><br>
++
++    <hr>
++    <label for="">Gender:</label>
++    
++    <br><br>
++    
++    <label for="">Male</label>
++    <input type="radio" name="" id="">
++    <label for="">female</label>
++    <input type="radio" name="" id="">
++    <label for="">Rather not to say</label>
++    <input type="radio" name="" id="">
++
++    <br><br>
++
++    <hr>
++    <label for="">Choose your Course:</label>
++    <select name="Course" id="">
++        <option value="CBA">College of Business Accountancy</option>
++        <option value="CHTM">College of Hospitality and Management</option>
++        <option value="CICTS">College of Information Technology and Computer Science</option>
++        <option value="COA">College of Accountancy</option>
++        <option value="CAFA">College of Architecture and Fine Arts</option>
++        <option value="CCJE">College of Criminal Justice and Education</option>
++        <option value="CONAHS">College of Nursing and Allied Health Science</option>
++        <option value="COE">College of Engineering</option>
++    </select>
++    
++    <br><br>
++
++    <label for="">Hobbies:</label>
++    <textarea name="" id=""></textarea>
++
++    <br><br>
++
++    <label for="">Address:</label>
++    <input type="text" name="Address" id="">
++
++    <br><br>
+ 
++    <input type="submit" value="register">
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 3c5a2441c852812bf765ec620ceabc1445afb2d0
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-06 01:48:02 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-06 01:48:02 +0000
+
+    added html file
+
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+new file mode 100644
+index 0000000..85b48ae
+--- /dev/null
++++ b/emmet-laboratory/04-form.html
+@@ -0,0 +1,21 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <input type="text" name="" id="">
++    <input type="email" name="" id="">
++    <input type="password" name="" id="">
++    <input type="checkbox" name="" id="">
++    <input type="radio" name="" id="">
++    <input type="submit" value="">
++
++    <hr>
++    <input type="text" placeholder="Enter Student Id">
++    
++
++</body>
++</html>
+\ No newline at end of file
+
+commit e18167baabbc21437de5e1b25e36f6094f627792
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-06 01:19:39 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-06 01:19:39 +0000
+
+    added html file
+
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+index 8de24e5..c5f8b82 100644
+--- a/emmet-laboratory/03-navigation.html
++++ b/emmet-laboratory/03-navigation.html
+@@ -30,5 +30,11 @@
+         <li>Projects</li>
+         <li>Contact</li>
+     </ol>
++
++    <input type="text">
++    <input type="text" placeholder="enter your name">
++    <input type="email" placeholder="enter your email">
++    <img src="image/Profile.jpg" alt="Profile photo">
++    <a href="https://www.google.com">google</a>
+ </body>
+ </html>
+\ No newline at end of file
+
+commit ad5b98041180bffa5dbda3dde9aeabd214c661e5
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-10-06 00:57:17 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-10-06 00:57:17 +0000
+
+    added html file
+
+diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
+new file mode 100644
+index 0000000..079288d
+--- /dev/null
++++ b/emmet-laboratory/01-basic.html
+@@ -0,0 +1,21 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1></h1>
++    <h2></h2>
++    <h2></h2>
++    <p></p>
++    <p></p>
++    <p></p>
++    <div></div>
++    <header></header>
++    <nav></nav>
++    <main></main>
++    <footer></footer>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/02-classes-ids.html b/emmet-laboratory/02-classes-ids.html
+new file mode 100644
+index 0000000..4bc013d
+--- /dev/null
++++ b/emmet-laboratory/02-classes-ids.html
+@@ -0,0 +1,71 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <p class="introduction"></p>
++    <div id="container"></div>
++    <div class="card feature"></div>
++    <section id="about" class="content-section"></section>
++
++    <h2 class="site-header"></h2>
++    <nav id="main-nav"></nav>
++    <main class="content"></main>
++    <section id="about"></section>
++    <footer class="site-footer"></footer>
++
++
++    <ul>
++        <li></li>
++    </ul>
++
++    
++    <na>
++        <ul>
++            <li></li>
++        </ul>
++    </na>
++    
++    <nav>
++        <ul>
++            <li></li>
++            <li></li>
++            <li></li>
++            <li></li>
++            <li></li>
++        </ul>
++    </nav>
++
++    <h1></h1>
++    <p></p>
++
++    <h1></h1>
++    <h2></h2>
++    <p></p>
++    <p></p>
++
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>
++    <li></li>    
++
++    <div></div>
++    <div></div>
++    <div></div>
++
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++    <p></p>
++
++    <h1>Web Technologies</h1>
++    <h1>My Web Development Journey</h1>
++    <p>I am learning HTML, CSS, JAVASCRIPT, and Web development.</p>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+new file mode 100644
+index 0000000..8de24e5
+--- /dev/null
++++ b/emmet-laboratory/03-navigation.html
+@@ -0,0 +1,34 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <ul>
++        <li class="item1"></li>
++        <li class="item2"></li>
++        <li class="item3"></li>
++        <li class="item4"></li>
++        <li class="item5"></li>
++    </ul>
++
++    <ul>
++        <li>Menu 1</li>
++        <li>Menu 2</li>
++        <li>Menu 3</li>
++        <li>Menu 4</li>
++        <li>Menu 5</li>
++    </ul>
++
++    <h3>Challenge</h3>
++    <ol>
++        <li>Home</li>
++        <li>About</li>
++        <li>Services</li>
++        <li>Projects</li>
++        <li>Contact</li>
++    </ol>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/emmet-laboratory/index.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+
+commit a28503d2b148a4c35d96393a9f2a88c103c2f3e6
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-26 02:00:44 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-09-26 02:00:44 +0000
+
+    added file
+
+diff --git a/HTML-LAB/links.html b/HTML-LAB/links.html
+index f1f8f5b..537bfdf 100644
+--- a/HTML-LAB/links.html
++++ b/HTML-LAB/links.html
+@@ -1,15 +1,26 @@
+ <!DOCTYPE html>
+ <html lang="en">
++   
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+ </head>
+ <body>
++    
++    <p id="Top-page"></p>
+     <a href="index.html"> HOME | <a href="about.html"> ABOUT | <a href="contact.html"> CONCTACT</a> </a></a><p></p>
+     <a href="https://www.google.com/"> Google link</a><p></p>
+     <a href="https://www.youtube.com/"> Youtube link</a><p></p>
+     <a href="https://github.com/"> Github link</a><p></p>
+     <a href="https://www.uc-bcf.edu.ph/"> University of cordilleras link</a><p></p>
++    
++    <h2 id="#Top-page"> </h2>
++    <a href="#bonus-section">Jump down to the Bonus Section</a>
++    <div style="height: 1000px;"></div>
++    <h2> Bonus aguy</h2>
++    <p>You successfully jumped straight down to this section!</p>
++    <a href="#Top-page" class ="text">Bact to top page</a><p></p>
++    <p id="bonus-section"></p>
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 562366aadd7f92a61c896cb6cbe9802fabc511ea
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-24 01:48:52 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-09-24 01:48:52 +0000
+
+    added file
+
+diff --git a/HTML-LAB/links.html b/HTML-LAB/links.html
+new file mode 100644
+index 0000000..f1f8f5b
+--- /dev/null
++++ b/HTML-LAB/links.html
+@@ -0,0 +1,15 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <a href="index.html"> HOME | <a href="about.html"> ABOUT | <a href="contact.html"> CONCTACT</a> </a></a><p></p>
++    <a href="https://www.google.com/"> Google link</a><p></p>
++    <a href="https://www.youtube.com/"> Youtube link</a><p></p>
++    <a href="https://github.com/"> Github link</a><p></p>
++    <a href="https://www.uc-bcf.edu.ph/"> University of cordilleras link</a><p></p>
++</body>
++</html>
+\ No newline at end of file
+
+commit ca35cd33029089ba55470715c6ac3082f2ac70d3
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-24 01:44:56 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-09-24 01:44:56 +0000
+
+    html file
+
+diff --git a/HTML-LAB/contact.html b/HTML-LAB/contact.html
+new file mode 100644
+index 0000000..d5033b2
+--- /dev/null
++++ b/HTML-LAB/contact.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <p>Contact number: 09083265871</p>
++</body>
++</html>
+\ No newline at end of file
+
+commit a774aaa43a544ba3f93f959ed3c7716f63232787
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-24 01:41:13 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-09-24 01:41:13 +0000
+
+    html file
+
+diff --git a/HTML-LAB/about.html b/HTML-LAB/about.html
+new file mode 100644
+index 0000000..ab77c46
+--- /dev/null
++++ b/HTML-LAB/about.html
+@@ -0,0 +1,28 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    =========================
++    <h2>My Personal Page</h2>
++    =========================
++    <p>Barrioga Esteban jr T</p>
++    <p>Bachelor of Science in Information Technologies</p>
++    <hr>
++    <h2>About me</h2>
++    -------------------------
++    <p>I am a student in University of Cordilleras, I have a interest in coding.2nd-year Bachelor of Science in Information Technology (BSIT) student at the University of the Cordilleras. My passion for technology lies at the intersection of logical problem-solving and visual creativity, which naturally drew me toward the Web Technology track. Over the past two years of my academic journey at UC, I have been building a solid foundation in core computing concepts, training my technical mindset to adapt to the fast-evolving landscape of modern software and development. </p>
++
++    <p>In my studies, I am deeply focused on mastering Web Technologies, where I enjoy exploring both front-end aesthetics and back-end logic. I am gaining hands-on experience working with foundational tools like HTML, CSS, and JavaScript, as well as learning how modern web architectures operate. Beyond just writing code, I thrive on the challenge of taking a complex idea and translating it into a responsive, user-friendly digital application. I consistently look for opportunities to apply classroom concepts to real-world development scenarios through practical laboratory work and team-driven programming projects.</p>
++
++    <p>When I am not debugging code or reviewing course modules. I believe that continuous learning is the key to thriving in tech, and I am highly motivated to expand my skillset toward modern frameworks and full-stack capabilities. As I progress through my second year at UC, I am eager to connect with fellow student developers, participate in local tech circles, and look forward to internships where I can contribute to meaningful web projects.</p>
++    <hr>
++    <h2>My Hobbies</h2>
++    -------------------------
++    <p>I enjoy coding, Gaming, Eating, Hiking, and Playing Guitar</p>
++    =========================
++</body>
++</html>
+\ No newline at end of file
+
+commit 7219c63cf951c3c9b80698d03e352e71bbabc3ce
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-24 01:29:58 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-09-24 01:29:58 +0000
+
+    html file
+
+diff --git a/HTML-LAB/lists.html b/HTML-LAB/lists.html
+index 07b5f71..58794ad 100644
+--- a/HTML-LAB/lists.html
++++ b/HTML-LAB/lists.html
+@@ -38,5 +38,30 @@
+         <li>PHP</li>
+         <li>C#</li>
+     </ol>
++
++    <hr>
++
++    <ul>
++    <li>Computer Science
++        <ul>
++            <li>Programming
++                <ul>
++                    <li>Java</li>
++                    <li>Python</li>
++                    <li>PHP</li>
++                </ul>
++            </li>
++            <li>Web Development
++                <ul>
++                    <li>HTML</li>
++                    <li>CSS</li>
++                    <li>JavaScript</li>
++                </ul>
++            </li>
++        </ul>
++    </li>
++</ul>
++
++    
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 27c893fe51d8ba0880236cf6f48f395a48f8ecfc
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-19 01:57:35 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-09-19 01:57:35 +0000
+
+    added file
+
+diff --git a/HTML-LAB/lists.html b/HTML-LAB/lists.html
+new file mode 100644
+index 0000000..07b5f71
+--- /dev/null
++++ b/HTML-LAB/lists.html
+@@ -0,0 +1,42 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Lab_Act3 HTML Lists</title>
++</head>
++<body>
++    =====================
++    <h2>JOLLY BEEEEE</h2>
++    =====================
++    
++    <ul>
++        <li>Dine-in</li>
++        <li>Take-out</li>
++    </ul>
++
++    <hr>
++
++    <h3>Favorite Foods</h3>
++
++    <ul>
++        <li>Chicken</li>
++        <li>spag</li>
++        <li>fries</li>
++        <li>sundaey</li>
++        <li>floaty</li>
++        <li>Burger</li>
++    </ul>
++
++    <hr>
++
++    <h3>Top 5 Programming Languages</h3>
++    <ol>
++        <li>JavaScript</li>
++        <li>Python</li>
++        <li>Java</li>
++        <li>PHP</li>
++        <li>C#</li>
++    </ol>
++</body>
++</html>
+\ No newline at end of file
+
+commit c24d1da760cb06284a924cdf1576b1a4c840d576
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-19 01:33:38 +0000
+Commit:     Ban <huntingrock23@gmail.com>
+CommitDate: 2026-09-19 01:33:38 +0000
+
+    added file
+
+diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+new file mode 100644
+index 0000000..22e4684
+--- /dev/null
++++ b/HTML-LAB/formatting.html
+@@ -0,0 +1,109 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++     <h1>HTML Text Formatting</h1>
++    
++    <p>
++        This document demonstrates various HTML text formatting elements used to change visual styling or add semantic meaning to web text.
++    </p>
++
++    <hr>
++
++    <h2>HTML Formatting Elements</h2>
++
++   
++    <section>
++        <h3>b Element</h3>
++        <p>The b element defines bold text without giving it special semantic importance.</p>
++        <p>Example: The quick <b>bold</b> fox jumps over the lazy dog.</p>
++    </section>
++
++
++    <section>
++        <h3>strong Element</h3>
++        <p>The strong element defines text with strong importance or urgency.</p>
++        <p>Example: <strong>HTML</strong> stands for <em>HyperText Markup Language</em>.</p>
++    </section>
++
++   
++    <section>
++        <h3>i Element</h3>
++        <p>The i element defines text in an alternate voice or mood, such as technical terms or foreign phrases.</p>
++        <p>Example: The term <i>Homo sapiens</i> refers to modern humans.</p>
++    </section>
++
++   
++    <section>
++        <h3>em Element</h3>
++        <p>The em element defines emphasized text that changes stress meaning when read aloud.</p>
++        <p>Example: You <em>must</em> complete your assignment on time.</p>
++    </section>
++
++  
++    <section>
++        <h3>u Element</h3>
++        <p>The u element represents text with an unarticulated line, commonly used for proper names or misspelled text.</p>
++        <p>Example: Please correct the <u>mispelled</u> word in the paragraph.</p>
++    </section>
++
++   
++    <section>
++        <h3>mark Element</h3>
++        <p>The mark element defines text that is marked or highlighted for reference purposes.</p>
++        <p>Example: Remember to buy <mark>milk</mark> when visiting the grocery store.</p>
++    </section>
++
++  
++    <section>
++        <h3>small Element</h3>
++        <p>The small element defines smaller text, typically used for side comments, legal disclaimers, or copyright notices.</p>
++        <p>Example: Monthly Subscription Fee $10 <small>(Terms and conditions apply)</small>.</p>
++    </section>
++
++
++    <section>
++        <h3>del Element</h3>
++        <p>The del element represents text that has been deleted or removed from a document.</p>
++        <p>Example: The sale price is <del>$50.00</del> now reduced.</p>
++    </section>
++
++
++    <section>
++        <h3>ins Element</h3>
++        <p>The ins element represents text that has been inserted into a document.</p>
++        <p>Example: The new price is <ins>$29.99</ins> for a limited time.</p>
++    </section>
++
++
++    <section>
++        <h3>sub Element</h3>
++        <p>The sub element defines subscript text, rendered slightly below the normal line.</p>
++        <p>Example: Water consists of chemical compound H<sub>2</sub>O.</p>
++    </section>
++
++
++    <section>
++        <h3>sup Element</h3>
++        <p>The sup element defines superscript text, rendered slightly above the normal line.</p>
++        <p>Example: The energy formula is E = mc<sup>2</sup>.</p>
++    </section>
++
++    <hr>
++
++    <h2>Challenge Section: Mathematical Expressions and Chemical Formulas</h2>
++
++    <p>1. Mathematical Expression: x<sup>2</sup> + y<sup>2</sup> = z<sup>2</sup></p>
++
++    <p>2. Quadratic Term Expression: f(x) = a<sub>0</sub> + a<sub>1</sub>x + a<sub>2</sub>x<sup>2</sup></p>
++
++    <p>3. Chemical Equation: 2H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O</p>
++
++    <p>4. Photosynthesis Formula: 6CO<sub>2</sub> + 6H<sub>2</sub>O &rarr; C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub></p>
++
++</body>
++</html>
+\ No newline at end of file
+
+commit 662cbeb5b673f856b34b14248d719af5455a1ad8
+Author:     Ban <huntingrock23@gmail.com>
+AuthorDate: 2026-09-17 09:54:16 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-17 09:54:16 +0800
+
+    Delete HTML-LAB/formatting.html
+
+diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+deleted file mode 100644
+index c478fd4..0000000
+--- a/HTML-LAB/formatting.html
++++ /dev/null
+@@ -1,30 +0,0 @@
+-<!DOCTYPE html>
+-<html lang="en">
+-<head>
+-    <meta charset="UTF-8">
+-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-    <title>Document</title>
+-</head>
+-<body>
+-    <p>
+-        <strong>H2O</strong> stands for
+-        <em>Hydrogen,</em>
+-        <em>two hydrogen atoms,</em>
+-        <em>Oxygen</em>
+-
+-        <strong>E</strong>
+-        <b>
+-<strong>
+-<i>
+-<em>
+-<u>
+-<mark>
+-<small>
+-<del>
+-<ins>
+-<sub>
+-<sup>
+-    </p>
+-    <p>tite ni janryl</p>
+-</body>
+-</html>
+\ No newline at end of file
+
+commit 6458c13cfed7d114d51efad58d0f5fdcaec2c932
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-17 09:48:34 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-17 09:48:34 +0800
+
+    html file
+
+diff --git a/HTML-LAB/formatting.html b/HTML-LAB/formatting.html
+new file mode 100644
+index 0000000..c478fd4
+--- /dev/null
++++ b/HTML-LAB/formatting.html
+@@ -0,0 +1,30 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <p>
++        <strong>H2O</strong> stands for
++        <em>Hydrogen,</em>
++        <em>two hydrogen atoms,</em>
++        <em>Oxygen</em>
++
++        <strong>E</strong>
++        <b>
++<strong>
++<i>
++<em>
++<u>
++<mark>
++<small>
++<del>
++<ins>
++<sub>
++<sup>
++    </p>
++    <p>tite ni janryl</p>
++</body>
++</html>
+\ No newline at end of file
+
+commit 8f7d02894fc13b1c1b368ffab2bac1c414b669ee
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-17 09:20:49 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-17 09:20:49 +0800
+
+    html file
+
+diff --git a/HTML-LAB/index.html b/HTML-LAB/index.html
+new file mode 100644
+index 0000000..ab77c46
+--- /dev/null
++++ b/HTML-LAB/index.html
+@@ -0,0 +1,28 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    =========================
++    <h2>My Personal Page</h2>
++    =========================
++    <p>Barrioga Esteban jr T</p>
++    <p>Bachelor of Science in Information Technologies</p>
++    <hr>
++    <h2>About me</h2>
++    -------------------------
++    <p>I am a student in University of Cordilleras, I have a interest in coding.2nd-year Bachelor of Science in Information Technology (BSIT) student at the University of the Cordilleras. My passion for technology lies at the intersection of logical problem-solving and visual creativity, which naturally drew me toward the Web Technology track. Over the past two years of my academic journey at UC, I have been building a solid foundation in core computing concepts, training my technical mindset to adapt to the fast-evolving landscape of modern software and development. </p>
++
++    <p>In my studies, I am deeply focused on mastering Web Technologies, where I enjoy exploring both front-end aesthetics and back-end logic. I am gaining hands-on experience working with foundational tools like HTML, CSS, and JavaScript, as well as learning how modern web architectures operate. Beyond just writing code, I thrive on the challenge of taking a complex idea and translating it into a responsive, user-friendly digital application. I consistently look for opportunities to apply classroom concepts to real-world development scenarios through practical laboratory work and team-driven programming projects.</p>
++
++    <p>When I am not debugging code or reviewing course modules. I believe that continuous learning is the key to thriving in tech, and I am highly motivated to expand my skillset toward modern frameworks and full-stack capabilities. As I progress through my second year at UC, I am eager to connect with fellow student developers, participate in local tech circles, and look forward to internships where I can contribute to meaningful web projects.</p>
++    <hr>
++    <h2>My Hobbies</h2>
++    -------------------------
++    <p>I enjoy coding, Gaming, Eating, Hiking, and Playing Guitar</p>
++    =========================
++</body>
++</html>
+\ No newline at end of file
